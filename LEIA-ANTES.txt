@@ -1,0 +1,18 @@
+MY LITTLE WORLD 2027 — ATUALIZAÇÃO
+
+Arquivos incluídos:
+- index.html
+- sw.js
+- manifest.webmanifest
+
+IMPORTANTE:
+1. Não apague o repositório nem a pasta icons.
+2. Substitua somente os três arquivos acima, mantendo-os na raiz do repositório.
+3. Não envie este ZIP para o GitHub como se fosse o site; extraia os três arquivos primeiro.
+4. O código mantém a chave localStorage original "the2027girl_v2" e faz uma migração compatível com os campos antigos. Não limpe os dados do site/navegador.
+5. Depois de publicar, abra o endereço habitual do planner com internet e aguarde alguns instantes para o service worker atualizar.
+6. Entre no planner e use Configurações > Backup & segurança > Exportar backup para guardar uma cópia dos dados.
+
+Mantenha os arquivos icons/icon-192.png e icons/icon-512.png que já existem no repositório. O pacote não os substitui.
+
+Este pacote é uma atualização do app existente. A publicação no GitHub Pages ainda precisa ser feita manualmente; nada foi alterado no repositório por este pacote.
